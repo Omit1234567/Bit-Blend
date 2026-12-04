@@ -1,0 +1,6 @@
+{
+  "name": "The Fis-ifier",
+  "description": "Rearranges every pixel of any uploaded image to reconstruct a target reference image (defaulting to fis), with automatic Downloads saving and standalone Python export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
