@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <linearGradient id="accentA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="accentB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#1E293B" stroke-width="2" />
+
+  
+  <rect x="12" y="14" width="11" height="11" rx="2.5" fill="url(#accentA)" />
+  <rect x="26" y="14" width="11" height="11" rx="2.5" fill="url(#accentA)" opacity="0.45" />
+  <rect x="12" y="28" width="11" height="11" rx="2.5" fill="url(#accentA)" opacity="0.75" />
+  <rect x="12" y="42" width="11" height="11" rx="2.5" fill="url(#accentA)" opacity="0.35" />
+
+  
+  <rect x="41" y="12" width="11" height="11" rx="2.5" fill="url(#accentB)" opacity="0.4" />
+  <rect x="41" y="26" width="11" height="11" rx="2.5" fill="url(#accentB)" opacity="0.8" />
+  <rect x="27" y="40" width="11" height="11" rx="2.5" fill="url(#accentB)" opacity="0.55" />
+  <rect x="41" y="40" width="11" height="11" rx="2.5" fill="url(#accentB)" />
+
+  
+  <rect x="25" y="25" width="9" height="9" rx="2" fill="#F8FAFC" transform="rotate(15 29.5 29.5)" />
+  <rect x="33" y="31" width="7" height="7" rx="1.8" fill="#38BDF8" transform="rotate(-12 36.5 34.5)" />
+</svg>
